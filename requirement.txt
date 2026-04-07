@@ -1,0 +1,6 @@
+numpy
+pandas
+scikit-learn
+dash
+dash-bootstrap-components
+plotly
